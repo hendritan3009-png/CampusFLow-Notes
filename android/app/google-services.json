@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "26933778286",
+    "project_id": "campusflownotes",
+    "storage_bucket": "campusflownotes.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:26933778286:android:89239ec66dc063e7ead37f",
+        "android_client_info": {
+          "package_name": "com.example.projectuastaskmanagement"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "26933778286-ohj2dsdspju59u0ecoo9bqckhrf63msj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.projectuastaskmanagement",
+            "certificate_hash": "6156b4ff001030f4f0336ffddc032974d6977ed8"
+          }
+        },
+        {
+          "client_id": "26933778286-epu7p1rc2ebqlg8goptf7ocvt91jfv5n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAJI0FORNwzRyAJpzf9026iVvQs2iFP8Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "26933778286-epu7p1rc2ebqlg8goptf7ocvt91jfv5n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
