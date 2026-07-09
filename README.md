@@ -1,4 +1,3 @@
-"# Project" 
 Hendri (2303311097) – Project Coordinator (PIC)
 
 Bertanggung jawab sebagai Person in Charge (PIC) yang mengoordinasikan pelaksanaan proyek, menyusun konsep dan kebutuhan aplikasi To-Do List, merancang alur kerja (workflow) sistem, memantau progres pengembangan, serta memberikan dukungan dalam perancangan dan penyelesaian kendala teknis sebagai cadangan apabila diperlukan.
